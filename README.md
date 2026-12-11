@@ -21,3 +21,7 @@ aws logs tail "$(terraform output -raw log_group)" --region "$region" --since 10
 
 Після демонстрації виконайте `terraform destroy` у цьому каталозі. Виконуйте команду лише для стану цього навчального проєкту.
  Під час видалення цього навчального бакета об’єкти також видаляються.
+
+## Підтвердження роботи
+
+- [Справжня подія S3 у CloudWatch Logs](evidence/cloudwatch.png)
